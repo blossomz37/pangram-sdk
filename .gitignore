@@ -15,3 +15,4 @@ $RECYCLE.BIN/
 *~
 .directory
 .Trash-*
+*.env*
